@@ -61,6 +61,8 @@ POST	/api/tasks	Create a task	201, 400
 PUT	/api/tasks/:id	Full replace a task	200, 400, 404
 PATCH	/api/tasks/:id	Partial update a task	200, 400, 404
 DELETE	/api/tasks/:id	Delete a task	204, 404
+
+
 Task Schema
 json
 {
@@ -72,6 +74,7 @@ json
   "createdAt": "ISO timestamp",
   "updatedAt": "ISO timestamp"
 }
+
 🧠 How Each Topic Is Covered
 1. Node Core Modules
 Module	Where Used	What You Learn
@@ -331,6 +334,8 @@ Week 1	Native http server + fs/path/os/url scripts	native-demo.js + fileStore.js
 Week 2	Migrate to Express, implement all CRUD routes	Working GET/POST/PUT/PATCH/DELETE
 Week 3	Add middleware, validation, error handling, status codes	Complete Task API with clean structure
 ✅ Self-Check Checklist
+
+
 Before considering the project complete, verify you can answer:
 
 □ What's the difference between req.params and req.query?
@@ -341,20 +346,7 @@ Before considering the project complete, verify you can answer:
 □ What's the semantic difference between PUT and PATCH?
 □ What does req.headers['content-type'] tell you?
 □ How does new URL(req.url, base) help parse query strings?
-📚 References
-Node.js fs docs
 
-Node.js path docs
-
-Node.js os docs
-
-Node.js url docs
-
-Node.js http docs
-
-Express Routing Guide
-
-Express Middleware Guide
 
 📝 License
-MIT — free to use for learning.
+free to use for learning.
