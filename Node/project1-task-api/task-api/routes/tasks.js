@@ -18,6 +18,11 @@ router.use((req,res,next) => {
 router.get('/health', (req,res) => {
     res.status(200).json({
         status : 'ok',
-        
+        platform:os.platform(),
+        arch:os.arch(),
+        cpus:os.cpus().length,
+        freeMemMB: Math.round(os.freemem() /1024 / 1024),
+        totalMemMB: Math.round(os.totalmem() / 1024 /1024),
+        uptimeSec: Math.round(os.uptime()),
     })
 })
